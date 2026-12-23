@@ -1222,6 +1222,14 @@
       .mock-lang-bar { grid-template-columns: 1fr; justify-items: center; }
       #navDownloadBtn { display: none; }
     }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
   </style>
 </head>
 <body>
@@ -1660,7 +1668,8 @@
           <div class="glass-card">
             <div class="step-num">1</div>
             <h3 data-i18n="inst.s1t">Установите пакет</h3>
-            <p data-i18n="inst.s1d">Скачайте MacRay-v2.4.1.dmg из GitHub Releases и перетащите MacRay.app в папку «Программы».</p>
+            <p data-i18n="inst.s1d">Скачайте MacRay-v2.4.1.dmg из GitHub Releases и перетащите MacRay.app в папку «Программы». Подпись Apple Development, без нотаризации Apple.</p>
+            <a href="https://github.com/KingKemal/MacRay/releases/latest" target="_blank" rel="noopener noreferrer">GitHub Releases ↗</a>
           </div>
           <div class="glass-card">
             <div class="step-num">2</div>
@@ -1876,7 +1885,7 @@
           'inst.title': 'Установка и настройка за минуту',
           'inst.desc': 'Для MacRay на macOS требуется Mac с чипом Apple Silicon (arm64). Для MacRay Mobile — iPhone.',
           'inst.s1t': 'Установите пакет',
-          'inst.s1d': 'Скачайте MacRay-v' + downloadVersion + '.dmg из GitHub Releases и перетащите MacRay.app в папку «Программы».',
+          'inst.s1d': 'Скачайте MacRay-v' + downloadVersion + '.dmg из GitHub Releases и перетащите MacRay.app в папку «Программы». Подпись Apple Development, без нотаризации Apple.',
           'inst.s2t': 'Универсальный доступ',
           'inst.s2d': 'Включите MacRay в Системных настройках → Универсальный доступ для работы раскладки и замены выделения.',
           'inst.s3t': 'Офлайн или BYOK',
@@ -2027,7 +2036,7 @@
           'inst.title': 'Up and Running in One Minute',
           'inst.desc': 'MacRay for macOS requires an Apple Silicon Mac (arm64). MacRay Mobile runs on iPhone.',
           'inst.s1t': 'Install the DMG',
-          'inst.s1d': 'Download MacRay-v' + downloadVersion + '.dmg from GitHub Releases and drag MacRay.app into Applications.',
+          'inst.s1d': 'Download MacRay-v' + downloadVersion + '.dmg from GitHub Releases and drag MacRay.app into Applications. Signed with Apple Development, without Apple notarization.',
           'inst.s2t': 'Grant Accessibility',
           'inst.s2d': 'Enable MacRay in System Settings → Accessibility for layout auto-switching and inline selection replace.',
           'inst.s3t': 'Offline or BYOK',
