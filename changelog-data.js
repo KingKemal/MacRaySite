@@ -4,11 +4,11 @@
  */
 window.MACRAY_SITE_DATA = {
   "latestVersion": "2.4.1",
-  "downloadVersion": "2.4.0",
-  "downloadBuild": "49",
+  "downloadVersion": "2.4.1",
+  "downloadBuild": "50",
   "latestBuild": "50",
   "latestDate": "2026-12-23",
-  "macOSDownloadURL": "https://github.com/KingKemal/MacRay/releases/download/v2.4.0/MacRay-v2.4.0.dmg",
+  "macOSDownloadURL": "https://github.com/KingKemal/MacRay/releases/download/v2.4.1/MacRay-v2.4.1.dmg",
   "releasesURL": "https://github.com/KingKemal/MacRay/releases",
   "releases": [
     {
@@ -21,7 +21,7 @@ window.MACRAY_SITE_DATA = {
       ],
       "i18n": {
         "ru": {
-          "badge": "Тестовая сборка",
+          "badge": "Актуальный релиз",
           "title": "Переключение раскладки и словарь",
           "highlights": [
             "Если предложение начинается с «С», «И», «И с» или «А я», MacRay ждёт следующего слова и учитывает возможную опечатку при выборе раскладки.",
@@ -32,7 +32,7 @@ window.MACRAY_SITE_DATA = {
           ]
         },
         "en": {
-          "badge": "Test build",
+          "badge": "Latest Release",
           "title": "Keyboard switching and dictionary updates",
           "highlights": [
             "For Russian sentence openings such as “С”, “И”, “И с” and “А я”, MacRay checks the following word and considers possible typos before switching layouts.",
@@ -51,7 +51,7 @@ window.MACRAY_SITE_DATA = {
       "tags": ["macOS arm64", "Liquid Glass", "16 UI Locales", "Design System"],
       "i18n": {
         "ru": {
-          "badge": "Актуальный релиз",
+          "badge": "2.4.0",
           "title": "Единая дизайн-система кнопок, 6 вкладок настроек, 16 языков интерфейса и очищенные шорткаты",
           "highlights": [
             "Мгновенное переключение 16 языков интерфейса (и системного режима) без перезапуска во всех окнах, меню строки состояния, онбординге, инлайн-панели и сообщениях ошибок API.",
@@ -63,7 +63,7 @@ window.MACRAY_SITE_DATA = {
           ]
         },
         "en": {
-          "badge": "Latest Release",
+          "badge": "2.4.0",
           "title": "Unified Button Design System, 6 Settings Tabs, 16 Live UI Languages & Clean Shortcuts",
           "highlights": [
             "Instant live interface language switching across 16 locales (plus System) in every window, status bar menu, setup wizard, inline bar, and API diagnostic hint without restarting.",
