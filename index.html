@@ -1293,7 +1293,7 @@
               <span aria-hidden="true">⬇</span>
               <span id="heroDownloadLabel">Скачать MacRay v2.4.0 (.dmg)</span>
             </a>
-            <a class="btn btn-secondary" href="#changelog" data-i18n="hero.whatsNew">Что нового в v2.4.0</a>
+            <a class="btn btn-secondary" href="#changelog" data-i18n="hero.whatsNew">Что нового в v2.4.1</a>
             <a class="btn btn-secondary" href="#platforms" data-i18n="hero.compare">macOS и iOS</a>
           </div>
 
@@ -1729,7 +1729,7 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="changelog-data.js?v=2.4.0-49"></script>
+  <script src="changelog-data.js?v=2.4.1-50"></script>
   <script>
     (function () {
       var root = document.documentElement;
@@ -1741,11 +1741,14 @@
         releases: []
       };
 
+      var downloadVersion = siteData.downloadVersion || siteData.latestVersion;
+      var downloadBuild = siteData.downloadBuild || siteData.latestBuild;
+
       // Complete Bilingual UI Dictionary (RU / EN — Zero Mixed RU/EN Strings)
       var I18N = {
         ru: {
-          metaTitle: 'MacRay v' + siteData.latestVersion + ' — Переводчик, инлайн-панель и раскладка для macOS и iOS',
-          metaDesc: 'MacRay v' + siteData.latestVersion + ' (' + siteData.latestBuild + ') от KMLD MUSIC LAB: переводчик Liquid Glass 120 Гц, инлайн-панель ⌥⇧T, 3 тона, каскад ИИ + Apple Intelligence + Apple Offline и раскладка.',
+          metaTitle: 'MacRay v' + downloadVersion + ' — Переводчик, инлайн-панель и раскладка для macOS и iOS',
+          metaDesc: 'MacRay v' + downloadVersion + ' (' + downloadBuild + ') от KMLD MUSIC LAB: переводчик Liquid Glass 120 Гц, инлайн-панель ⌥⇧T, 3 тона, каскад ИИ + Apple Intelligence + Apple Offline и раскладка.',
           'nav.platforms': 'Платформы',
           'nav.byok': 'Офлайн и BYOK',
           'nav.changelog': 'Релизы',
@@ -1756,7 +1759,7 @@
           'nav.download': 'Скачать .dmg',
           'hero.title': 'Мгновенный перевод, инлайн-панель и раскладка для Mac и iPhone',
           'hero.lead': 'Единая экосистема нативных приложений на общем ядре MacRayCore: двухколоночный переводчик Liquid Glass 120 Гц (⌥T), всплывающая инлайн-панель у выделения (⌥⇧T), 3 выверенных тона, локальное автопереключение раскладки и каскад ИИ + Apple Intelligence + Apple Offline с 0% наценки на BYOK-токены.',
-          'hero.download': 'Скачать MacRay v' + siteData.latestVersion + ' (.dmg)',
+          'hero.download': 'Скачать MacRay v' + downloadVersion + ' (.dmg)',
           'hero.whatsNew': 'Что нового в v' + siteData.latestVersion,
           'hero.compare': 'macOS и iOS',
           'hero.chip1': 'Groq → Gemini → OpenRouter + Apple Intelligence',
@@ -1873,7 +1876,7 @@
           'inst.title': 'Установка и настройка за минуту',
           'inst.desc': 'Для MacRay на macOS требуется Mac с чипом Apple Silicon (arm64). Для MacRay Mobile — iPhone.',
           'inst.s1t': 'Установите пакет',
-          'inst.s1d': 'Скачайте MacRay-v' + siteData.latestVersion + '.dmg из GitHub Releases и перетащите MacRay.app в папку «Программы».',
+          'inst.s1d': 'Скачайте MacRay-v' + downloadVersion + '.dmg из GitHub Releases и перетащите MacRay.app в папку «Программы».',
           'inst.s2t': 'Универсальный доступ',
           'inst.s2d': 'Включите MacRay в Системных настройках → Универсальный доступ для работы раскладки и замены выделения.',
           'inst.s3t': 'Офлайн или BYOK',
@@ -1895,8 +1898,8 @@
           'footer.copy': '© 2026 KMLD MUSIC LAB · MacRay (macOS) и MacRay Mobile (iOS)'
         },
         en: {
-          metaTitle: 'MacRay v' + siteData.latestVersion + ' — Translator, Inline Selection Bar & Layout Switcher for macOS & iOS',
-          metaDesc: 'MacRay v' + siteData.latestVersion + ' (' + siteData.latestBuild + ') by KMLD MUSIC LAB: 120Hz Liquid Glass translator, floating inline bar (⌥⇧T), 3 tones, AI cascade + Apple Intelligence + Apple Offline, layout auto-switcher, and 0% BYOK markup.',
+          metaTitle: 'MacRay v' + downloadVersion + ' — Translator, Inline Selection Bar & Layout Switcher for macOS & iOS',
+          metaDesc: 'MacRay v' + downloadVersion + ' (' + downloadBuild + ') by KMLD MUSIC LAB: 120Hz Liquid Glass translator, floating inline bar (⌥⇧T), 3 tones, AI cascade + Apple Intelligence + Apple Offline, layout auto-switcher, and 0% BYOK markup.',
           'nav.platforms': 'Platforms',
           'nav.byok': 'Offline & BYOK',
           'nav.changelog': 'Changelog',
@@ -1907,7 +1910,7 @@
           'nav.download': 'Download .dmg',
           'hero.title': 'Instant Translation, Inline Bar & Smart Layout Switcher for Mac & iPhone',
           'hero.lead': 'A unified native app ecosystem built on shared MacRayCore: 120Hz two-column Liquid Glass translator (⌥T), non-activating floating inline selection bar (⌥⇧T), 3 calibrated tones, on-device keyboard layout auto-switching, and an AI cascade + Apple Intelligence + Apple Offline with 0% BYOK token markup.',
-          'hero.download': 'Download MacRay v' + siteData.latestVersion + ' (.dmg)',
+          'hero.download': 'Download MacRay v' + downloadVersion + ' (.dmg)',
           'hero.whatsNew': "What's New in v" + siteData.latestVersion,
           'hero.compare': 'macOS & iOS',
           'hero.chip1': 'Groq → Gemini → OpenRouter + Apple Intelligence',
@@ -2024,7 +2027,7 @@
           'inst.title': 'Up and Running in One Minute',
           'inst.desc': 'MacRay for macOS requires an Apple Silicon Mac (arm64). MacRay Mobile runs on iPhone.',
           'inst.s1t': 'Install the DMG',
-          'inst.s1d': 'Download MacRay-v' + siteData.latestVersion + '.dmg from GitHub Releases and drag MacRay.app into Applications.',
+          'inst.s1d': 'Download MacRay-v' + downloadVersion + '.dmg from GitHub Releases and drag MacRay.app into Applications.',
           'inst.s2t': 'Grant Accessibility',
           'inst.s2d': 'Enable MacRay in System Settings → Accessibility for layout auto-switching and inline selection replace.',
           'inst.s3t': 'Offline or BYOK',
@@ -2400,8 +2403,8 @@
 
       // 5. Instant Client-Side RU / EN Localization (Auto-Detected by Browser/OS + localStorage) & Version Wiring
       function applyVersionBindings() {
-        var ver = siteData.latestVersion || '2.4.0';
-        var bld = siteData.latestBuild || '49';
+        var ver = downloadVersion || '2.4.0';
+        var bld = downloadBuild || '49';
         var dlURL = siteData.macOSDownloadURL || ('https://github.com/KingKemal/MacRay/releases/download/v' + ver + '/MacRay-v' + ver + '.dmg');
 
         var eyebrow = document.getElementById('heroVersionEyebrow');
